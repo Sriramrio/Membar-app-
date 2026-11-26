@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: ./frontend # unga frontend folder name inga podunga
+        working-directory: ./frontend/apps/member-web
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
